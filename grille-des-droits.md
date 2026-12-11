@@ -1,6 +1,6 @@
 # La grille des droits
 
-Pour la remplir : [télécharger le tableur](../../raw/main/grille-des-droits.xlsx).
+Pour la remplir : [télécharger le tableur](https://github.com/emelineroblot/grille-droits-ia/raw/main/grille-des-droits.xlsx).
 
 **Elle lit, elle prépare, vous envoyez.** Si vous hésitez entre deux colonnes, mettez l'action dans « Elle ne fera jamais ». Vous pourrez toujours ouvrir plus tard.
 

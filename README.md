@@ -1,6 +1,6 @@
 # La grille des droits : branchez l'IA sur vos outils, sans perdre le contrôle
 
-### → [Télécharger la grille (tableur)](../../raw/main/grille-des-droits.xlsx)
+### → [Télécharger la grille (tableur)](https://github.com/emelineroblot/grille-droits-ia/raw/main/grille-des-droits.xlsx)
 
 Elle s'ouvre dans Excel, Google Sheets ou LibreOffice. Vous pouvez aussi [la lire en ligne](grille-des-droits.md).
 
@@ -12,7 +12,7 @@ C'est la ressource d'une vidéo de la chaîne [EMDIGITAL](https://www.youtube.co
 
 | Fichier | Contenu |
 |---|---|
-| [`grille-des-droits.xlsx`](../../raw/main/grille-des-droits.xlsx) | La grille à remplir, 7 outils déjà remplis en exemple, les actions à bloquer |
+| [`grille-des-droits.xlsx`](https://github.com/emelineroblot/grille-droits-ia/raw/main/grille-des-droits.xlsx) | La grille à remplir, 7 outils déjà remplis en exemple, les actions à bloquer |
 | [`grille-des-droits.md`](grille-des-droits.md) | Les mêmes exemples, à lire en ligne |
 | [`reglages-claude.md`](reglages-claude.md) | Où régler les droits dans Claude, et l'essai qui vérifie que rien ne part |
 | [`consignes.md`](consignes.md) | Les demandes à copier : les premières questions, la relance, les deux tâches planifiées |
